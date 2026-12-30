@@ -2,7 +2,13 @@
 
 كلمة صغيرة، عالم كبير
 
-Free Arabic (ar), European Portuguese (pt-PT), English (en), French (fr) and Spanish (es) communication resources for children and families. This repository starts with a Copilot implementation kit. The application is still to be built.
+Free Arabic (ar), European Portuguese (pt-PT), English (en), French (fr), Spanish (es) and German (de) communication resources for children and families. This repository starts with a Copilot implementation kit. The application is still to be built.
+
+## Delivery targets
+
+- Web and PWA with Next.js App Router.
+- Native iOS and Android apps with React Native and Expo. Follow the [mobile implementation and test plan](docs/MOBILE.md) alongside W002–W018.
+- Six locales across all three targets, including Deutsch. On an existing checkout, audit earlier work for missing mobile or translation coverage before continuing.
 
 ## Start in VS Code
 
@@ -21,7 +27,7 @@ See [usage controls](docs/USAGE.md). Checkpoints are for continuity and cost tra
 | [W000](docs/tasks/W000.md) | Project brief and validation | S |
 | [W001](docs/tasks/W001.md) | Visual identity | S |
 | [W002](docs/tasks/W002.md) | Application foundation | L |
-| [W003](docs/tasks/W003.md) | all five languages | M |
+| [W003](docs/tasks/W003.md) | all six languages | M |
 | [W004](docs/tasks/W004.md) | Home and navigation | M |
 | [W005](docs/tasks/W005.md) | Content library | L |
 | [W006](docs/tasks/W006.md) | Vocabulary | M |
