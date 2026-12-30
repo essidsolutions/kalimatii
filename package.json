@@ -1,0 +1,22 @@
+{
+  "name": "kalimatii",
+  "private": true,
+  "scripts": {
+    "web:dev": "pnpm --filter @kalimatii/web dev",
+    "web:build": "pnpm --filter @kalimatii/web build",
+    "mobile:dev": "pnpm --filter @kalimatii/mobile start",
+    "mobile:android": "pnpm --filter @kalimatii/mobile android",
+    "mobile:ios": "pnpm --filter @kalimatii/mobile ios",
+    "lint": "pnpm --filter @kalimatii/web lint",
+    "typecheck": "pnpm --filter @kalimatii/shared typecheck && pnpm --filter @kalimatii/web typecheck && pnpm --filter @kalimatii/mobile typecheck",
+    "test": "pnpm --filter @kalimatii/shared test",
+    "test:e2e": "pnpm --filter @kalimatii/web test:e2e",
+    "build": "pnpm --filter @kalimatii/web build",
+    "validate:content": "pnpm --filter @kalimatii/shared validate",
+    "scan:privacy": "node scripts/privacy-scan.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.15.4"
+}

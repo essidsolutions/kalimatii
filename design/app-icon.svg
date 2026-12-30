@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Kalimatii app icon</title>
+  <desc id="desc">A navy speech bubble with a teal communication point</desc>
+  <rect width="512" height="512" rx="112" fill="#FAFAF7"/>
+  <path d="M256 76c-100 0-180 72-180 162 0 66 43 122 106 148l-18 78 90-58c96-6 182-74 182-168C436 148 356 76 256 76z" fill="#20364B"/>
+  <circle cx="256" cy="238" r="92" fill="#2CB5A0"/>
+  <circle cx="256" cy="238" r="28" fill="#FAFAF7"/>
+  <rect x="62" y="72" width="48" height="12" rx="6" fill="#F2C94C"/>
+</svg>

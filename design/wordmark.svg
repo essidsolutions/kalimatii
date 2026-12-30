@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" role="img" aria-labelledby="title desc">
+  <title id="title">Kalimatii wordmark</title>
+  <desc id="desc">Kalimatii and the Arabic phrase a small word, a big world</desc>
+  <rect width="720" height="180" rx="24" fill="#FAFAF7"/>
+  <g aria-label="Kalimatii">
+    <circle cx="86" cy="90" r="54" fill="#20364B"/>
+    <circle cx="86" cy="90" r="28" fill="#2CB5A0"/>
+    <circle cx="86" cy="90" r="8" fill="#FAFAF7"/>
+  </g>
+  <text x="160" y="92" fill="#20364B" font-family="system-ui, Arial, sans-serif" font-size="56" font-weight="700">Kalimatii</text>
+  <text x="160" y="146" direction="rtl" unicode-bidi="plaintext" fill="#20364B" font-family="system-ui, 'Noto Sans Arabic', Tahoma, Arial, sans-serif" font-size="34" lang="ar">كلمة صغيرة، عالم كبير</text>
+</svg>

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "fictional-water",
+    "version": 1,
+    "reviewStatus": "draft",
+    "rightsStatus": "pending",
+    "references": ["Fictional planning fixture only"],
+    "asset": {
+      "path": "/fixtures/water.svg",
+      "attribution": "Original fictional fixture",
+      "licenseStatus": "pending"
+    },
+    "variants": {
+      "ar": { "text": "ماء", "altText": "رسمة ماء تجريبية" },
+      "pt-PT": { "text": "Água", "altText": "Desenho fictício de água" },
+      "en": { "text": "Water", "altText": "Fictional water illustration" },
+      "fr": { "text": "Eau", "altText": "Illustration fictive d’eau" },
+      "es": { "text": "Agua", "altText": "Ilustración ficticia de agua" },
+      "de": { "text": "Wasser", "altText": "Fiktive Wasserillustration" }
+    },
+    "localeReviews": {
+      "ar": { "language": "pending", "specialist": "pending", "reviewedVersion": 1 },
+      "pt-PT": { "language": "pending", "specialist": "pending", "reviewedVersion": 1 },
+      "en": { "language": "pending", "specialist": "pending", "reviewedVersion": 1 },
+      "fr": { "language": "pending", "specialist": "pending", "reviewedVersion": 1 },
+      "es": { "language": "pending", "specialist": "pending", "reviewedVersion": 1 },
+      "de": { "language": "pending", "specialist": "pending", "reviewedVersion": 1 }
+    }
+  }
+]

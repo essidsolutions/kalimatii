@@ -55,8 +55,40 @@ Follow AGENTS.md. Read docs/PROJECT_STATUS.md, docs/USAGE.md and docs/tasks/W001
 - W016–W018 check accessibility, privacy, pilot readiness and rollback. Real reviews and deployment are separate actions.
 - W019 and W020 are independent future experiments.
 
+## Documentation
+
+- [Project vision](docs/PROJECT_VISION.md)
+- [Product requirements](docs/PRODUCT_REQUIREMENTS.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Design system](docs/DESIGN_SYSTEM.md)
+- [Accessibility](docs/ACCESSIBILITY.md)
+- [Privacy](docs/PRIVACY.md)
+- [Content model](docs/CONTENT_MODEL.md)
+- [Content governance](docs/CONTENT_GOVERNANCE.md)
+- [Validation plan](docs/VALIDATION_PLAN.md)
+- [Decisions](docs/DECISIONS.md)
+
 ## Resume a partial run
 
 ```text
 Read AGENTS.md and the current handoff. Open only the active task and relevant changes. Resume at the first unverified step within the remaining budget. Do not repeat completed work. Report the failing check if still blocked.
 ```
+
+## Monorepo setup
+
+```text
+pnpm install --frozen-lockfile
+pnpm dev
+pnpm mobile:dev
+pnpm build
+pnpm test
+pnpm lint
+pnpm typecheck
+pnpm test:e2e
+```
+
+- `apps/web` is the Next.js App Router static web/PWA target.
+- `apps/mobile` is the Expo React Native iOS/Android target.
+- `packages/shared` holds portable locale metadata and will hold shared content, validation and design tokens.
+- Native SDK, simulator and signing evidence remains platform-specific and is not inferred from web tests.

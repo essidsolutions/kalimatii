@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalimatii visual identity preview</title>
+  <style>
+    :root {
+      --navy: #20364B;
+      --teal: #2CB5A0;
+      --cream: #FAFAF7;
+      --yellow: #F2C94C;
+      --error: #A33A38;
+      --white: #FFFFFF;
+      --font: system-ui, "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #e8ecef; color: var(--navy); font-family: var(--font); }
+    main { display: grid; gap: 24px; padding: 24px; justify-content: center; }
+    .phone, .tablet { background: var(--cream); border: 1px solid #aab4bc; border-radius: 16px; overflow: hidden; }
+    .phone { width: min(360px, calc(100vw - 32px)); }
+    .tablet { width: min(768px, calc(100vw - 32px)); }
+    header { display: flex; align-items: center; gap: 12px; padding: 16px; border-bottom: 1px solid #d6dce0; }
+    header img { width: 48px; height: 48px; }
+    header strong { font-size: 20px; }
+    .content { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 16px; }
+    .card { min-height: 96px; border: 2px solid var(--navy); border-radius: 12px; background: var(--white); padding: 12px; }
+    .card.ar { direction: rtl; text-align: right; }
+    .card.pt { direction: ltr; text-align: left; }
+    .primary { min-height: 48px; margin: 0 16px 16px; border: 2px solid var(--navy); border-radius: 12px; background: var(--teal); color: var(--navy); font: inherit; font-weight: 700; }
+    .primary:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+    .highlight { display: inline-block; border-radius: 4px; background: var(--yellow); color: var(--navy); padding: 2px 6px; }
+    .error { margin: 0 16px 16px; border: 2px solid var(--error); border-radius: 8px; padding: 12px; color: var(--error); background: var(--cream); }
+    .notice { margin: 16px; border-left: 4px solid var(--teal); padding: 12px; background: var(--white); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="phone" aria-label="Phone-width preview">
+      <header><img src="app-icon.svg" alt=""><strong>Kalimatii</strong></header>
+      <div class="notice">اختيار تجريبي · <span class="highlight">Português europeu</span></div>
+      <div class="content">
+        <article class="card ar" lang="ar" dir="rtl"><strong>ماء</strong><br>أحتاج إلى الماء</article>
+        <article class="card pt" lang="pt-PT" dir="ltr"><strong>Água</strong><br>Preciso de água</article>
+      </div>
+      <button class="primary" type="button">اختر · Escolher</button>
+      <div class="error" role="alert">خطأ تجريبي · Exemplo de erro; a ação não foi realizada.</div>
+    </section>
+    <section class="tablet" aria-label="Tablet-width preview">
+      <header><img src="app-icon.svg" alt=""><strong>كلمة صغيرة، عالم كبير</strong></header>
+      <div class="notice" lang="pt-PT" dir="ltr">Pré-visualização local — sem ligação externa.</div>
+      <div class="content">
+        <article class="card ar" lang="ar" dir="rtl"><strong>مرحبًا</strong><br>كلمة صغيرة، عالم كبير</article>
+        <article class="card pt" lang="pt-PT" dir="ltr"><strong>Olá</strong><br>Uma pequena palavra, um grande mundo</article>
+      </div>
+      <button class="primary" type="button">مواصلة · Continuar</button>
+    </section>
+  </main>
+</body>
+</html>
