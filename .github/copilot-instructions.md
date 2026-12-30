@@ -3,3 +3,5 @@ Follow AGENTS.md continuous development by default. Resume from docs/PROJECT_STA
 Use the six locales and Next.js stack in AGENTS.md. Treat older narrower plans as superseded.
 
 Build both Next.js web/PWA and native Expo React Native for iOS and Android. Apply docs/MOBILE.md alongside each relevant task. Include German (de) in every locale check. Reconcile earlier gaps before new work.
+
+Apply docs/DOCKER.md immediately on resume. Backfill missing W002 Docker work without resetting the handoff. Run web checks via Compose and mobile tooling on the host. Continue automatically after each checkpoint, including when a runtime check must be deferred.

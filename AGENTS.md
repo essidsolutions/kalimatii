@@ -22,3 +22,6 @@ Maintain one locale registry. Arabic is RTL, the other five LTR. All six need UI
 
 ## Required native apps
 Keep Next.js and the PWA for web. Deliver installable iOS and Android clients using Expo, React Native and TypeScript with native controls, no WebView wrapper. Apply docs/MOBILE.md at W002–W018. If resuming later, close earlier mobile and German gaps first, preserving the existing web implementation. Track web, iOS and Android evidence separately. Missing SDKs defer only platform-specific checks. Never infer native success from browser tests.
+
+## Docker continuity
+Read docs/DOCKER.md on initial setup, Docker changes and release rehearsal. Implement the Docker-first web foundation at W002 or retrofit it immediately if already past W002. Preserve local changes, existing application layout and checkpoint progress. Use Compose for web checks and run Expo, Metro and mobile SDKs on the host. Missing Docker or platform tooling defers affected checks only. Record gaps and continue through W020. No destructive Docker operations, unrelated resource changes, pushes or deployment.

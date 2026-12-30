@@ -10,12 +10,16 @@ Free Arabic (ar), European Portuguese (pt-PT), English (en), French (fr), Spanis
 - Native iOS and Android apps with React Native and Expo. Follow the [mobile implementation and test plan](docs/MOBILE.md) alongside W002–W018.
 - Six locales across all three targets, including Deutsch. On an existing checkout, audit earlier work for missing mobile or translation coverage before continuing.
 
+## Docker workflow
+
+The [Docker implementation plan](docs/DOCKER.md) covers web development, isolated tests and local Caddy release rehearsal. Native mobile development stays on the host. On resume, close outstanding Docker gaps before continuing the active task. Treat commands as planned until verified.
+
 ## Start in VS Code
 
 Open the repository in Copilot Agent mode. Preserve existing local edits. Paste once per session.
 
 ```text
-Follow AGENTS.md continuous development. Resume from the working tree and handoff, implement through W020 and verify each checkpoint. Continue past pending external reviews. Keep work local.
+Follow AGENTS.md continuous development and docs/DOCKER.md. Resume from the working tree and handoff, implement through W020 and verify each checkpoint. Continue past pending external reviews. Keep work local.
 ```
 
 See [usage controls](docs/USAGE.md). Checkpoints are for continuity and cost tracking. Only explicit budget limits stop spending. A host interruption may require resuming the session with the same prompt.
@@ -26,7 +30,7 @@ See [usage controls](docs/USAGE.md). Checkpoints are for continuity and cost tra
 |---|---|---|
 | [W000](docs/tasks/W000.md) | Project brief and validation | S |
 | [W001](docs/tasks/W001.md) | Visual identity | S |
-| [W002](docs/tasks/W002.md) | Application foundation | L |
+| [W002](docs/tasks/W002.md) | Application and Docker foundation | L |
 | [W003](docs/tasks/W003.md) | all six languages | M |
 | [W004](docs/tasks/W004.md) | Home and navigation | M |
 | [W005](docs/tasks/W005.md) | Content library | L |

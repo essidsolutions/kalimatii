@@ -18,3 +18,6 @@ Use an opt-in local storage adapter such as SQLite on native and IndexedDB on we
 
 ## W016–W018 — Evidence and release hold
 For each platform record build type, device or simulator, locale, checks run, result and remaining steps. Test VoiceOver and TalkBack, reduced motion, large text, denied permissions and network isolation. Verify release bundles exclude drafts, secrets, analytics and unnecessary permissions. Run local debug builds and offline-capable builds where tooling allows. A JS bundle, Expo Go preview or responsive browser check alone does not establish an installable app. Record missing SDKs, devices or signing prerequisites as unverified. Keep distribution on hold pending human review and separate authorization.
+
+## Host and container boundary
+Follow [Docker instructions](DOCKER.md). Run Expo, Metro, Xcode, Android Studio and native builds on the host. Expose mobile:start, mobile:ios and mobile:android at the workspace root. Test that a shared package edit reaches both Metro and the Compose web service without sharing installed dependencies.
