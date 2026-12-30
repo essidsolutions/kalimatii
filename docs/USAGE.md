@@ -7,7 +7,7 @@ Use the lowest-cost available model capable of the task. S suits focused writing
 | M | 8,000 |
 | L | 14,000 |
 
-These are planning checkpoints, not predictions, enforced limits or billing conversions. Before starting, check remaining allowance and set a personal credit ceiling. If counters are hidden, use one task and at most two failed repair attempts as the checkpoint. Stop earlier if the ceiling is reached. Preserve work and report missing checks. Never skip validation to claim completion.
+These are planning checkpoints, not predictions, enforced limits or billing conversions. Respect explicitly configured spending limits. With no visible meter, record NA and keep working. At each checkpoint reduce context, log progress and continue. After two failed repair attempts isolate the issue per AGENTS.md. Never skip validation to claim completion.
 
 ## Record each run privately
 1. Copy docs/usage-template.csv to usage.local.csv at the repo root. Append one row per run, including retries. Keep the template empty.
@@ -16,4 +16,4 @@ These are planning checkpoints, not predictions, enforced limits or billing conv
 4. In a spreadsheet group by task and model, sum numeric totals separately by unit and currency, count NA rows and flag partial coverage. Compare each run with its checkpoint before continuing. Never extrapolate missing usage.
 
 ## Context discipline
-Start a fresh chat per task. Read targeted files and short error excerpts only. Reuse existing scripts. No full scans, raw log dumps or agent loops. Keep the final report under 150 words plus essential blockers. A longer task can resume from the handoff.
+Reuse the active session and compact context at checkpoints. Read targeted files and short error excerpts only. Reuse existing scripts. No full scans, raw log dumps or agent loops. Keep the final report under 150 words plus essential blockers. If the host ends the run, resume from the handoff.

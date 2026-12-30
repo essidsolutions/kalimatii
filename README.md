@@ -6,20 +6,13 @@ Free Arabic and European Portuguese communication resources for children and fam
 
 ## Start in VS Code
 
-1. Clone the repository and open its folder. For an existing checkout, preserve local changes and fast-forward main before starting.
-2. Create a working branch with `git switch -c work/w000`. Copy the [usage template](docs/usage-template.csv) locally as described in [usage instructions](docs/USAGE.md).
-3. Open Copilot Chat in Agent mode and paste the following.
+Open the repository in Copilot Agent mode. Preserve existing local edits. Paste once per session.
 
 ```text
-Read AGENTS.md, docs/PROJECT_STATUS.md, docs/USAGE.md and docs/tasks/W000.md. Execute W000 only. Verify the deliverables, update the handoff and stop. No app scaffolding, commits or pushes.
+Follow AGENTS.md continuous development. Resume from the working tree and handoff, implement through W020 and verify each checkpoint. Continue past pending external reviews. Keep work local.
 ```
 
-4. Review changed and untracked files with `git status --short` and inspect their contents. Record private usage. Review checks before committing and merging through your normal workflow.
-5. For each new task start from updated main on its own branch. Replace W001 below with the selected ID. Stop at W018 unless deliberately exploring optional modules.
-
-```text
-Follow AGENTS.md. Read docs/PROJECT_STATUS.md, docs/USAGE.md and docs/tasks/W001.md. Execute only W001 including its checks and handoff. Stop before committing.
-```
+See [usage controls](docs/USAGE.md). Checkpoints are for continuity and cost tracking. Only explicit budget limits stop spending. A host interruption may require resuming the session with the same prompt.
 
 ## Task index
 
@@ -54,9 +47,3 @@ Follow AGENTS.md. Read docs/PROJECT_STATUS.md, docs/USAGE.md and docs/tasks/W001
 - W010–W015 add family resources and offline use.
 - W016–W018 check accessibility, privacy, pilot readiness and rollback. Real reviews and deployment are separate actions.
 - W019 and W020 are independent future experiments.
-
-## Resume a partial run
-
-```text
-Read AGENTS.md and the current handoff. Open only the active task and relevant changes. Resume at the first unverified step within the remaining budget. Do not repeat completed work. Report the failing check if still blocked.
-```
