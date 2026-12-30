@@ -1,0 +1,9 @@
+usage.local.csv
+.env*
+!.env.example
+node_modules/
+.next/
+out/
+coverage/
+playwright-report/
+test-results/

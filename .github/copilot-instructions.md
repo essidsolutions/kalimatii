@@ -1,0 +1,1 @@
+Follow AGENTS.md. Use docs/PROJECT_STATUS.md and docs/USAGE.md, then read only the requested task under docs/tasks/. Do not start the next task automatically. Treat all child-facing content as draft until reviewed. Keep private usage data out of this public repository.
